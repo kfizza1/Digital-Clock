@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .box {
+            background-color: #cacaca;
+        }
+
+        p {
+            font-size: 20px;
+            background: orange;
+            margin-top: 10px;
+            margin-bottom: 2px;
+            padding: 20px 50px;
+            border-radius: 10px;
+        }
+        h1{
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="box">
+            <h1 id="title">Digital Clock</h1>
+            <p id="time"></p>
+        </div>
+    </div>
+    <script>
+        const time = document.getElementById("time")
+
+        setInterval(function () {
+            let date = new Date()
+            time.innerHTML = date.toLocaleTimeString()
+        }, 1000);
+    </script>
+</body>
+
+</html>
